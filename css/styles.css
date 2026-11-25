@@ -320,13 +320,33 @@ a { color: inherit; }
 .podium .gold span::before { background: linear-gradient(135deg, #f6e7b0, #c9a24a); }
 .podium .silver span::before { background: linear-gradient(135deg, #f1f1f1, #9da3a8); }
 .podium .bronze span::before { background: linear-gradient(135deg, #e8b48a, #9a5b2c); }
-.podium em { font-style: normal; font-weight: 600; letter-spacing: .05em; color: var(--gold-deep); }
+.podium em { font-style: normal; font-weight: 600; letter-spacing: .05em; color: var(--gold-deep); font-variant-numeric: tabular-nums; }
+.prize .prize__desc + .podium { margin-top: .9rem; }
+.prize__ladder { list-style: none; padding: 0; margin: .9rem 0 0; font-size: .88rem; }
+.prize__ladder li {
+  display: flex; justify-content: space-between; gap: 1rem;
+  padding: .45rem .9rem; border-top: 1px solid var(--line);
+}
+.prize__ladder li span:last-child { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+.prize--feature .prize__ladder li { border-top-color: rgba(255, 255, 255, .08); }
+.prize--feature .prize__ladder li span:first-child { color: var(--muted-on-dark); }
+.prize--feature .prize__ladder li span:last-child { color: var(--gold-light); }
+.prize__ladder--plain { margin-top: 0; }
+.prize__ladder--plain li { padding-inline: 0; }
+.prize__ladder--plain li:first-child { border-top: 0; padding-top: 0; }
+.prize__ladder--plain li span:first-child { color: var(--text-muted); }
+.prize__amount {
+  margin: 0 0 .4rem; font-family: var(--font-display); font-weight: 700; font-size: 2rem; line-height: 1;
+  color: var(--gold-deep);
+}
+.prize__amount::before { content: "LKR "; font-size: .9rem; letter-spacing: .1em; }
+.prize__note { margin: -1rem 0 1.5rem; color: var(--text-muted); font-size: .92rem; }
 .prize--feature .podium em { color: var(--gold); }
 
 /* ---------- Timeline ---------- */
 .timeline {
   list-style: none; padding: 0; margin: 0;
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1rem;
   counter-reset: none;
 }
 .timeline li {
@@ -349,6 +369,27 @@ a { color: inherit; }
 .notice .venue-link { text-decoration-color: currentColor; font-weight: 600; }
 .notice .venue-link:hover { color: inherit; text-decoration-thickness: 2px; }
 .timeline__date { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-top: -.25rem; }
+.timeline__what strong { color: var(--gold-light); font-weight: 600; }
+.timeline__what.tba { color: var(--gold); }
+.timeline__note { margin: 1.5rem 0 0; max-width: 760px; font-size: .85rem; color: var(--muted-on-dark); }
+.timeline__times {
+  font-size: .82rem; color: var(--muted-on-dark); font-variant-numeric: tabular-nums;
+  padding-top: .5rem; border-top: 1px solid rgba(255, 255, 255, .07);
+}
+.entry__payment {
+  margin-top: 1.5rem; padding: 1.25rem 1.4rem;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.entry__payment h3 { margin: 0 0 .5rem; font-family: var(--font-display); font-size: 1.1rem; }
+.entry__payment p { margin: 0 0 .5rem; }
+.entry__payment .fine-print { margin: .75rem 0 0; }
+.entry__perks { list-style: none; padding: 0; margin: 0 0 1.25rem; display: grid; gap: .6rem; }
+.entry__perks li {
+  padding: .75rem 1rem; border-left: 3px solid var(--gold);
+  background: var(--ivory); border-radius: 0 8px 8px 0; color: var(--text-muted); font-size: .93rem;
+}
+.entry__perks strong { color: var(--ink); }
+.card__list small { color: var(--muted-on-dark); font-size: .78rem; }
 .timeline__what { font-size: .9rem; color: var(--text-on-dark); }
 
 /* ---------- Entry ---------- */
@@ -390,6 +431,7 @@ a { color: inherit; }
 .rules ol, .rules p { margin: 0; padding: 1.1rem 1.5rem 1.3rem 3rem; color: var(--text-muted); }
 .rules p { padding-left: 1.5rem; }
 .rules li { margin-bottom: .55rem; }
+.rules a { color: var(--gold-deep); font-weight: 600; overflow-wrap: anywhere; }
 .rules li::marker { color: var(--gold-deep); font-weight: 600; }
 
 /* ---------- Contact ---------- */
