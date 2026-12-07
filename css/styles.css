@@ -405,6 +405,19 @@ a { color: inherit; }
   background: var(--gold-grad); color: var(--ink);
   font-size: .74rem; font-weight: 700; letter-spacing: .02em;
 }
+.register__card--closed {
+  background: var(--cream); color: var(--text-muted); border-color: var(--line);
+  box-shadow: none; cursor: default;
+}
+.register__card--closed::before { background: var(--line); }
+.register__card--closed:hover { transform: none; border-color: var(--line); box-shadow: none; }
+.register__card--closed .register__tag { color: var(--text-muted); }
+.register__card--closed .register__name { color: var(--text-muted); }
+.register__card--closed .register__meta { color: var(--text-muted); }
+.register__closed {
+  margin-top: auto; padding-top: 1rem;
+  font-weight: 700; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; color: #a33a2c;
+}
 .register__go {
   margin-top: auto; padding-top: 1rem;
   font-weight: 600; font-size: .9rem; color: var(--gold-light);
