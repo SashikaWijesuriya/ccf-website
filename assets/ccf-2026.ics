@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ccf-2026@colombochessfestival
-DTSTAMP:20261203T000000Z
-SEQUENCE:1
+DTSTAMP:20261208T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261216
 SUMMARY:Colombo Chess Festival 2026
-LOCATION:All Ceylon Buddhist Congress\, Colombo\, Sri Lanka
-DESCRIPTION:FIDE-rated Classical\, Rapid and Blitz Open tournaments.\nAll Ceylon Buddhist Congress: https://maps.app.goo.gl/smYsWEoiC2Lag8an6
+LOCATION:All Ceylon Buddhist Congress & Dharmavijaya Foundation\, Colombo 7\, Sri Lanka
+DESCRIPTION:FIDE-rated Classical\, Rapid and Blitz Open tournaments.\nAll Ceylon Buddhist Congress: https://maps.app.goo.gl/smYsWEoiC2Lag8an6\nDharmavijaya Foundation (Classical Open): https://www.google.com/maps/search/?api=1&query=Dharmavijaya%20Foundation%2C%20Colombo%207
 END:VEVENT
 END:VCALENDAR
