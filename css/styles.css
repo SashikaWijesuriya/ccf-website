@@ -429,6 +429,17 @@ a { color: inherit; }
   background: var(--gold-grad); color: var(--ink);
   font-size: .74rem; font-weight: 700; letter-spacing: .02em;
 }
+.register__card--feature { grid-column: 1 / -1; padding: 2rem 2rem 1.75rem; }
+.register__card--feature .register__name { font-size: clamp(1.7rem, 4vw, 2.3rem); }
+.register__facts {
+  list-style: none; padding: 0; margin: .75rem 0 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: .9rem 1.5rem;
+}
+.register__facts li { display: flex; flex-direction: column; gap: .15rem; color: #fff; font-size: .95rem; }
+.register__facts li span {
+  font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted-on-dark);
+}
+.register__card--feature .register__go { font-size: 1rem; }
 .register__card--closed {
   background: var(--cream); color: var(--text-muted); border-color: var(--line);
   box-shadow: none; cursor: default;
